@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure 隐图 - 隐私政策</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+            background: #0a0a0a; color: #e0e0e0;
+            line-height: 1.8; padding: 24px 20px;
+            max-width: 680px; margin: 0 auto;
+        }
+        h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; color: #fff; }
+        h2 { font-size: 20px; font-weight: 600; margin: 32px 0 12px; color: #fff; }
+        p, li { font-size: 15px; color: #b0b0b0; margin-bottom: 12px; }
+        ul { padding-left: 20px; }
+        .date { font-size: 13px; color: #666; margin-bottom: 32px; }
+        .brand { color: #888; font-size: 13px; letter-spacing: 2px; margin-bottom: 4px; }
+        a { color: #6eb6ff; }
+        hr { border: none; border-top: 1px solid #222; margin: 32px 0; }
+    </style>
+</head>
+<body>
+    <div class="brand">PURE · 隐图</div>
+    <h1>隐私政策</h1>
+    <p class="date">生效日期：2026 年 2 月 22 日</p>
+
+    <p>Pure（隐图）是一款照片隐私保护工具，致力于帮助用户在分享照片前移除其中的敏感元数据（如 GPS 坐标、设备信息、拍摄时间等）。我们高度重视您的隐私。</p>
+
+    <h2>1. 数据收集</h2>
+    <p><strong>我们不收集任何个人数据。</strong></p>
+    <ul>
+        <li>所有照片处理均在您的设备本地完成，不会上传至任何服务器。</li>
+        <li>我们不使用任何第三方分析 SDK、广告追踪工具或数据采集框架。</li>
+        <li>我们不收集设备标识符、IP 地址、位置信息或使用行为数据。</li>
+    </ul>
+
+    <h2>2. 网络访问</h2>
+    <p>Pure 不需要网络连接即可运行核心功能。唯一的网络访问场景为：</p>
+    <ul>
+        <li><strong>Apple StoreKit</strong>：用于处理应用内购买（一次性买断 Pro 版），由 Apple 系统框架直接处理。</li>
+        <li><strong>反向地理编码</strong>：将 GPS 坐标转换为可读地名（如"广州市天河区"），数据发送至 Apple Maps 服务。此调用由 iOS 系统框架自动处理，Pure 不会将 GPS 数据发送至任何第三方。</li>
+    </ul>
+
+    <h2>3. 照片访问</h2>
+    <ul>
+        <li>Pure 仅在您主动选择照片时请求访问权限。</li>
+        <li>我们使用 Apple 提供的 <code>PhotosPicker</code> 框架，仅能访问您明确选择的照片。</li>
+        <li>净化后的照片保存至您的相册或覆盖原图（取决于您的设置），处理过程中的临时数据在完成后立即释放。</li>
+    </ul>
+
+    <h2>4. 数据存储</h2>
+    <ul>
+        <li><strong>本地存储</strong>：应用设置（如语言偏好、每日免费额度使用量）存储在设备本地的 UserDefaults 中。</li>
+        <li><strong>iCloud 同步</strong>：购买状态和使用配额通过 Apple iCloud Key-Value Store 在您的设备间同步，这是 Apple 提供的端到端加密服务。</li>
+    </ul>
+
+    <h2>5. 第三方服务</h2>
+    <p>Pure 不包含任何第三方 SDK。所有功能均使用 Apple 原生框架实现。</p>
+
+    <h2>6. 儿童隐私</h2>
+    <p>Pure 不面向 13 岁以下儿童，也不会故意收集任何儿童的个人信息。</p>
+
+    <h2>7. 隐私政策更新</h2>
+    <p>我们可能会不时更新本隐私政策。更新后的版本将在本页面公布，并更新生效日期。</p>
+
+    <h2>8. 联系我们</h2>
+    <p>如果您对本隐私政策有任何疑问，请通过以下方式联系我们：</p>
+    <p>📧 <a href="mailto:pure.yintu@gmail.com">pure.yintu@gmail.com</a></p>
+
+    <hr>
+    <p style="font-size: 12px; color: #555; text-align: center;">© 2026 Pure 隐图. All rights reserved.</p>
+</body>
+</html>
